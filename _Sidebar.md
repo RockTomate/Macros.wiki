@@ -1,4 +1,4 @@
-Input Macros
+# Input Macros
 <br><br>
 [`count`](count)
 <br>
@@ -8,6 +8,6 @@ Input Macros
 
 ***
 
-Output Macros
+# Output Macros
 <br><br>
 [`addto`](addto)
