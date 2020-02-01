@@ -1,6 +1,6 @@
 Input Macros
-* [`count`](count)
-* [`split`](split)
-* [`get`](get)
+<br>[`count`](count)
+<br>[`split`](split)
+<br>[`get`](get)
 
 Output Macros
