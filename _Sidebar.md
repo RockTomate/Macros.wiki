@@ -1,9 +1,13 @@
 Input Macros
 <br><br>
-[`count`](count)
+[`count`](input/count)
 <br>
-[`split`](split)
+[`split`](input/split)
 <br>
-[`get`](get)
+[`get`](input/get)
+
+***
 
 Output Macros
+<br><br>
+[`addto`](output/addto)
