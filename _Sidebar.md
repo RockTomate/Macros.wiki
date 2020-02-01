@@ -5,7 +5,5 @@
 <br>
 [`get`](get)
 
-***
-
 ### Output Macros
 [`addto`](addto)
