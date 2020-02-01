@@ -1,5 +1,4 @@
 # Input Macros
-<br><br>
 [`count`](count)
 <br>
 [`split`](split)
@@ -9,5 +8,4 @@
 ***
 
 # Output Macros
-<br><br>
 [`addto`](addto)
