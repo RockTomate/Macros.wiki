@@ -6,10 +6,10 @@ For example, `percentage(50, 1000)` will return `50`.
 
 ## Arguments
 
-| Argument      | Description                              |
-|---------------|------------------------------------------|
-| `float`      | First value |
-| `float`      | Second value |
+| Argument     | Description    |
+|--------------|----------------|
+| `float`      | First value    |
+| `float`      | Second value   |
 
 ## Returns
 

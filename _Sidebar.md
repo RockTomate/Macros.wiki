@@ -1,19 +1,35 @@
 ### Input Macros
-[`count`](count)
+[`count`](in_count)
 <br>
-[`split`](split)
+[`split`](in_split)
 <br>
-[`get`](get)
+[`get`](in_get)
 <br>
-[`read`](read)
+[`read`](in_read)
 <br>
-[`load`](load)
+[`load`](in_load)
 <br>
-[`abs`](abs)
+[`abs`](in_abs)
 <br>
-[`percentage`](percentage)
+[`percentage`](in_percentage)
 <br>
-[`sum`](sum)
+[`sum`](in_sum)
+<br>
+[`contains`](in_contains)
+<br>
+[`invert`](in_invert)
+<br>
+[`equal`](in_equal)
+<br>
+[`has_key`](in_has_key)
+<br>
+[`path`](in_path)
+<br>
+[`pretty`](in_pretty)
+<br>
+[`length`](in_length)
 
 ### Output Macros
-[`addto`](addto)
+[`addto`](out_addto)
+<br>
+[`invert`](out_invert)

@@ -1,14 +1,13 @@
 ## Brief
 
-Sums 2 values together.
+Counts the number of characters in a string.
 
 ## Arguments
 
 | Argument      | Description                              |
 |---------------|------------------------------------------|
-| `float`      | First value |
-| `float`      | Second value |
+| `string`      | String which characters will be counted. |
 
 ## Returns
 
-`float` - a sum of 2 values
+`int` - Number of characters a given string has.
