@@ -11,3 +11,13 @@ Returns an inverted boolean.
 ## Returns
 
 `bool` - An inverted boolean.
+
+## Example
+```
+invert('true')
+```
+
+### Output
+```
+False
+```

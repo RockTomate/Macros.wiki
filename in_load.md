@@ -11,3 +11,13 @@ Loads an asset file from a given path
 ## Returns
 
 `UnityEngine.Object[]` - an array of loaded Unity objects.
+
+## Example
+```
+load('Assets/ExampleFolder/)
+```
+
+### Output
+```
+UnityEngine.Object[]
+```

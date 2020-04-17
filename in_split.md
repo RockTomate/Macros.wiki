@@ -12,3 +12,16 @@ Splits a string and puts contents into a collection.
 ## Returns
 
 `IEnumerable<string>` - collection of split strings.
+
+## Example
+```
+split('this;is;pretty;neat', ';')
+```
+
+### Output (if contents printed out)
+```
+this
+is
+pretty
+neat
+```

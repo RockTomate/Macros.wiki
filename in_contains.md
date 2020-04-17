@@ -12,3 +12,16 @@ Determines whether a given collection contains a value
 ## Returns
 
 `bool` - True if collection does contain an item.
+
+## Example
+
+Given a variable: `fruits` = ['apple', 'banana', 'orange']
+
+```
+contains(%fruits%, 'apple')
+```
+
+### Output
+```
+True
+```

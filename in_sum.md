@@ -12,3 +12,13 @@ Sums 2 values together.
 ## Returns
 
 `float` - a sum of 2 values
+
+## Example
+```
+sum('3', '2')
+```
+
+### Output
+```
+5
+```

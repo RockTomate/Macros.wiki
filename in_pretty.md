@@ -11,3 +11,13 @@ Prettifies a string.
 ## Returns
 
 `string` - Prettified string
+
+## Example
+```
+pretty('helloThere')
+```
+
+### Output
+```
+Hello There
+```

@@ -11,3 +11,13 @@ Returns the absolute value of a specified number.
 ## Returns
 
 `float` - an absolute number.
+
+## Example
+```
+abs('-50')
+```
+
+### Output
+```
+50
+```

@@ -2,8 +2,6 @@
 
 Gets the value between 0 and 100 to specify percentage progress between 2 values.
 
-For example, `percentage(50, 1000)` will return `50`.
-
 ## Arguments
 
 | Argument     | Description    |
@@ -14,3 +12,13 @@ For example, `percentage(50, 1000)` will return `50`.
 ## Returns
 
 `int` - a value between 0 and 100.
+
+## Example
+```
+percentage(50, 1000)
+```
+
+### Output
+```
+5
+```

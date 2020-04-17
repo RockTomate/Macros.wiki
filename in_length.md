@@ -11,3 +11,13 @@ Counts the number of characters in a string.
 ## Returns
 
 `int` - Number of characters a given string has.
+
+## Example
+```
+length('four')
+```
+
+### Output
+```
+4
+```
