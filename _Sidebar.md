@@ -28,6 +28,14 @@
 [`pretty`](in_pretty)
 <br>
 [`length`](in_length)
+<br>
+[`if`](in_if)
+<br>
+[`envar`](in_envar)
+<br>
+[`incr`](in_incr)
+<br>
+[`decr`](in_decr)
 
 ---
 
