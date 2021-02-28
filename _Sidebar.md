@@ -36,7 +36,14 @@
 [`incr`](in_incr)
 <br>
 [`decr`](in_decr)
-
+<br>
+[`peel`](in_peel)
+<br>
+[`is_git_repo`](in_is_git_repo)
+<br>
+[`get_git_last_commit_hash`](in_get_git_last_commit_hash)
+<br>
+[`get_git_current_branch`](in_get_git_current_branch)
 ---
 
 ### Output Macros
